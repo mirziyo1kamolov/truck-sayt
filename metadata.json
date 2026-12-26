@@ -1,0 +1,6 @@
+{
+  "name": "Truk transport",
+  "description": "Truk transport — skroll bilan boshqariladigan yuk tashish vitrinasi, interaktiv 3D konteyner-kran deposi va animatsiyali logistika sayti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
